@@ -5,7 +5,7 @@ oder nervt.
 
 ## Projekte
 
-- **[isio-receiver](https://github.com/Tobit-Hostmann/isio-receiver)** – TechniSat ISIO ohne Cloud steuern
+- **[technisat-isio-control](https://github.com/Tobit-Hostmann/technisat-isio-control)** – TechniSat ISIO ohne Cloud steuern
   und Aufnahmen programmieren. Ersatz für die **MyTechniSat**- und **TechniSat-CONNECT**-App, seit der
   TechniSat-Server nicht mehr erreichbar ist.
 - **[prime-video-ad-skipper-safari](https://github.com/Tobit-Hostmann/prime-video-ad-skipper-safari)** –
